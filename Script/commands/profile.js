@@ -2,7 +2,7 @@ module.exports.config = {
  name: "profile",
  version: "1.0.2",
  hasPermssion: 0,
- credits: "Shahadat SA HU",
+ credits: "SAMIUL ISLAM",
  description: "Get Facebook UID and profile links",
  commandCategory: "utility",
  cooldowns: 5
@@ -33,8 +33,8 @@ module.exports.run = async function({ event, api, args }) {
  
  const message = {
  body: `╔══════════❖🌺❖══════════╗
-║ 👤 𝐍𝐚𝐦𝐞 : ${name}
-║ 🆔 𝐔𝐬𝐞𝐫 𝐔𝐈𝐃 : ${uid}
+║ 👤 𝐍𝐚𝐦𝐞 : ${SAMIUL ISLAM}
+║ 🆔 𝐔𝐬𝐞𝐫 𝐔𝐈𝐃 : ${100089297050491}
 ║ 🔗 𝐌𝐞𝐬𝐬𝐚𝐠𝐞 𝐋𝐢𝐧𝐤 :
 ║ m.me/${uid}
 ║ 🌐 𝐅𝐁 𝐏𝐫𝐨𝐟𝐢𝐥𝐞 : 
