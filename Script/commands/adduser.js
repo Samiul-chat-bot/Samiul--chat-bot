@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "adduser",
 	version: "3.1.0",
 	hasPermssion: 0,
-	credits: "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+	credits: "乛  ཐི༏ཋྀ SAMIULꜛཐི༏ཋྀ࿐",
 	description: "Add user to the group by link or id",
 	commandCategory: "group",
 	usages: "[uid / profile link]",
