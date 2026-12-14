@@ -91,11 +91,11 @@ module.exports.run = async function ({ api, event }) {
 ❤️ Relation ➺ ${bold("SINGLE")}
 ━━━━━━━━━━━━━━
 🌐 ${bold("CONTACT")}
-📘 Messenger ➺ mrjuwel444
+📘 Messenger ➺ https://m.me/samiul.islam.258396?hash=AbY0lw1yLsdFA079&source=qr
 📱 WhatsApp ➺ +8801788306506
-📸 Instagram ➺ mrjuwel_2025
-🎵 TikTok ➺ mrjuwel2025
-✈️ Telegram ➺ mrjuwel2025
+📸 Instagram ➺ https://www.instagram.com/samiulislam8863?jplx=NWlybzQ3dXhhbHE1
+🎵 TikTok ➺ https://www.tiktok.com/@userhz8vnsuvzz?_r=1&_t=ZS-9CD2e5V4LdH
+✈️ Telegram ➺ t.me/Uyhhy2
 📧 Email ➺ ******
 ━━━━━━━━━━━━━━
 🕒 ${bold(time)}
