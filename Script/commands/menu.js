@@ -99,7 +99,7 @@ module.exports.config = {
   name: "menu",
   version: "5.1.0",
   hasPermssion: 1,
-  credits: "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+  credits: "乛 ཐི༏ཋྀ SAMIULꜛཐི༏ཋྀ࿐",
   description: "Pro control panel",
   commandCategory: "system",
   usages: "menu",
