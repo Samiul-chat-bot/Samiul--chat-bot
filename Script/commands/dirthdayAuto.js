@@ -6,7 +6,7 @@ module.exports.config = {
   name: "birthdayAuto",
   version: "3.0.1",
   hasPermssion: 0,
-  credits: "MR JUWEL",
+  credits: "SAMIUL ISLAM",
   description: "Fixed auto birthday system",
   commandCategory: "system",
   cooldowns: 5
@@ -77,20 +77,20 @@ module.exports.run = async function ({ api, event, args }) {
 
   let msg = "";
   let attachment = null;
-  const link = "fb.com/mrjuwel2025";
+  const link = "https://www.facebook.com/share/19oUw4qNxC/";
 
 
   // 1–12 days before birthday
   if (diff >= 1 && diff <= 12) {
-    msg = `📢 𝑴𝑹 𝑱𝑼𝑾𝑬𝑳 এর জন্মদিন আসতে আর বাকি *${diff} দিন*!\n🎁 উইশ করার জন্য রেডি থাকেন! 🥳\n${link}`;
+    msg = `📢 SAMIUL ISLAM এর জন্মদিন আসতে আর বাকি *${diff} দিন*!\n🎁 উইশ করার জন্য রেডি থাকেন! 🥳\n${link}`;
   }
 
   // Birthday today
   else if (diff === 0) {
     msg =
-      `️🎉 আজ 𝑴𝑹 𝑱𝑼𝑾𝑬𝑳 এর জন্মদিন! 🎂\n\n` +
+      `️🎉 আজ SAMIUL এর জন্মদিন! 🎂\n\n` +
         `🎂ღ𝑯𝒂𝒑𝒑𝒚 𝑩𝒊𝒓𝒕𝒉𝒅𝒂𝒚\n` +
-        `𝑻𝒐𝒐 𝒀𝒐𝒖 𝑱𝒖𝒘𝒆𝒍🥳\n\n` +
+        `𝑻𝒐𝒐 𝒀𝒐𝒖 samiul🥳\n\n` +
         `জন্মদিনের শুভেচ্ছা ও ভালোবাসা রইলো❤᭄\n` +
         `“-༎আজকের༎এই༎দিন༎༎🍂🥀༊༅তোমার༅জন্য༅অনেক💞!!🤗༊༅\n` +
         `সুখময়༎নতুন༎এক༅প্রভাত༎🥰🥀🖤༎\n` +
@@ -101,8 +101,8 @@ module.exports.run = async function ({ api, event, args }) {
         `🎊𝐇𝐀𝐏𝐏𝐘 𝐁𝐈𝐑𝐓𝐇𝐃𝐀𝐘 🎉\n\n` +
         `'愛✮⃝⟨🅒🄴🅞⟩✮⃝愛\n` +
         `╔━━━♛🎀♛━━━╗\n` +
-        `ᯓ✮⃝𝗝𝗨🆆𝗘𝗟࿐\n` +
-        `💚ღ𝑴𝒂𝒏𝒚 𝑴𝒂𝒏𝒚 𝑯𝒂𝒑𝒑𝒚 𝑹𝒆𝒕𝒖𝒓𝒏 𝑶𝒇𝒇 𝑻𝒉𝒆 𝑫𝒂𝒚 𝑱𝒖𝒘𝒆𝒍ღ\n${link}`;
+        `ᯓ✮⃝SAMIUL࿐\n` +
+        `💚ღ𝑴𝒂𝒏𝒚 𝑴𝒂𝒏𝒚 𝑯𝒂𝒑𝒑𝒚 𝑹𝒆𝒕𝒖𝒓𝒏 𝑶𝒇𝒇 𝑻𝒉𝒆 𝑫𝒂𝒚 samiulღ\n${link}`;
 
     // FIXED MULTI-SEND IMAGE
     if (fs.existsSync(__dirname + "/birthday.jpg")) {
