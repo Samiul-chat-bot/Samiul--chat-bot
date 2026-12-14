@@ -9,7 +9,7 @@ module.exports.config = {
   // শুধু "bot" লিখলেও ACCESS DENIED পাঠিয়ে দেয়।
   // অ্যাডমিন চেক নিচে run-এর ভেতরেই আছে।
   hasPermssion: 0,
-  credits: "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+  credits: "乛  ཐི༏ཋྀ Samiul ꜛཐི༏ཋྀ࿐",
   description: "Bot ON/OFF — only works with 'bot on' / 'bot off' / 'bot status'",
   commandCategory: "system",
   usages: "bot on | bot off | bot off 30m | bot status",
