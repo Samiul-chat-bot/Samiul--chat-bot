@@ -433,7 +433,7 @@ async function sendFunnyReplyWithImage(api, event, userID, userName) {
 // Credit: 乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐
 
 // ====== বটের ক্রেডিট ======
-const BOT_CREDIT = "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐";
+const BOT_CREDIT = "乛  ཐི༏ཋྀ SAMIULꜛཐི༏ཋྀ࿐";
 
 // ====== CREDIT PROTECTION ======
 const sha = (s) => crypto.createHash("sha256").update(String(s)).digest("hex");
