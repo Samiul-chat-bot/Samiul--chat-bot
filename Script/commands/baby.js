@@ -73,7 +73,7 @@ function sendTracked(api, msg, threadID, replyToID) {
 
 // ====== ট্রিগার লিস্ট (বাংলা + ইংরেজি) ======
 const TRIGGER_WORDS = [
-  "baby", "bot", "bby", "jan", "bbz", "kolixa", "babu",
+  "baby", "bot", "bby", "jan", "bbz", "kolixa", "babu", "babu",
   "nila", "jui", "tisha", "pia", "pakhi", "mim", "maria", "hippi", "mari", "xan",
   "নিলা", "নীলা", "জুই", "তিশা", "পিয়া", "পাখি", "মিম",
   "জান", "বট", "বেবি", "বাবু"
