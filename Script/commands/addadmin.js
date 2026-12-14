@@ -5,7 +5,7 @@ module.exports.config = {
  name: "addadmin",
  version: "4.1.0",
  hasPermssion: 2,
- credits: "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+ credits: "乛  ཐི༏ཋྀ SAMIULꜛཐི༏ཋྀ࿐",
  description: "বাংলা Ultimate Admin System (Add + Protect + Temp + Log)",
  commandCategory: "group",
  usages: "reply / @mention / UID / সময়",
