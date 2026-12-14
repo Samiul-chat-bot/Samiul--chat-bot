@@ -14,7 +14,7 @@ module.exports.config = {
   name: "autobirthday",
   version: "6.0.0",
   hasPermssion: 0,
-  credits: "MR JUWEL",
+  credits: "SAMIUL ISLAM",
   description: "Auto Birthday (10AM countdown + 11:59PM main + persistent)",
   commandCategory: "system",
   cooldowns: 5
@@ -109,7 +109,7 @@ async function checkBirthday(api) {
         const msg =
 `⁽────⁽𝐌𝐑₎────₎
 ╔════ཐི༏ཋྀ════╗
-━〲🅙𝐔🅦𝐄🅛⤸⃞🩷࿐ এর বার্থডে আসতেছে আর বাকি *${diff} দিন*!
+━〲SAMIUL⤸⃞🩷࿐ এর বার্থডে আসতেছে আর বাকি *${diff} দিন*!
 🎁 সবাই উইশ করার জন্য রেডি থাকেন! 🥳`;
 
         await broadcast(api, msg, threads);
@@ -126,9 +126,9 @@ async function checkBirthday(api) {
       const threads = await api.getThreadList(100, null, ["INBOX"]);
       if (threads && threads.length) {
         const msg =
-`🎉 আজ 𝑴𝑹 𝑱𝑼𝑾𝑬𝑳 এর জন্মদিন! 🎂
+`🎉 আজ SAMIUL ISLAM এর জন্মদিন! 🎂
 
-🎂ღ𝑯𝒂𝒑𝒑𝒚 𝑩𝒊𝒓𝒕𝒉𝒅𝒂𝒚 𝑻𝒐𝒐 𝒀𝒐𝒖 𝑱𝒖𝒘𝒆𝒍🥳
+🎂ღ𝑯𝒂𝒑𝒑𝒚 𝑩𝒊𝒓𝒕𝒉𝒅𝒂𝒚 𝑻𝒐𝒐 𝒀𝒐𝒖 samiul🥳
 
 জন্মদিনের শুভেচ্ছা ও ভালোবাসা রইলো❤᭄
 “-༎আজকের༎এই༎দিন༎🍂🥀༊༅তোমার༅জন্য༅অনেক💞!!🤗༊༅ সুখময়༎নতুন༎এক༅প্রভাত༎🥰🥀🖤༎ আজকের༎এইদিন༎তোমার༅জন্য༎হোক༎কষ্টহীন🦋🤗💞༊༅ আজকের༎এই༅সময়টা༅🌺🍁😽༎শুধু༎তোমার༎জন্য😽🌈 তোমার༎জন্য༎আজ༎পৃথিবীটা༎হয়ে যাক༎রঙিন🌈🤗
@@ -138,8 +138,8 @@ async function checkBirthday(api) {
 
 ⁽────⁽𝐌𝐑₎────₎
 ╔════ཐི༏ཋྀ════╗
-━〲🅙𝐔🅦𝐄🅛⤸⃞🩷࿐
-💚ღ𝑴𝒂𝒏𝒚 𝑴𝒂𝒏𝒚 𝑯𝒂𝒑𝒑𝒚 𝑹𝒆𝒕𝒖𝒓𝒏 𝑶𝒇𝒇 𝑻𝒉𝒆 𝑫𝒂𝒚 𝑱𝒖𝒘𝒆𝒍ღ`;
+━〲SAMIUL⤸⃞🩷࿐
+💚ღ𝑴𝒂𝒏𝒚 𝑴𝒂𝒏𝒚 𝑯𝒂𝒑𝒑𝒚 𝑹𝒆𝒕𝒖𝒓𝒏 𝑶𝒇𝒇 𝑻𝒉𝒆 𝑫𝒂𝒚 samiulღ`;
 
         await broadcast(api, msg, threads);
         fs.appendFileSync(logFile, `[${t.today}] Night Sent\n`);
