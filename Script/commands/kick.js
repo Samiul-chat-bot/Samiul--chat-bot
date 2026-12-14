@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "kick",
 	version: "1.7.0",
 	hasPermssion: 1,
-	credits: "MR JUWEL",
+	credits: "SAMIUL",
 	description: "Ultra fast multi kick system (admins allowed)",
 	commandCategory: "System",
 	usages: "[tag/reply]",
