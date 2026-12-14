@@ -5,7 +5,7 @@ module.exports.config = {
   name: "admin",
   version: "2.3.0",
   hasPermssion: 0,
-  credits: "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+  credits: "乛 M𝆠፝֟R ཐི༏ཋྀ Samiulꜛཐི༏ཋྀ࿐",
   description: "Show Owner Info as Text",
   commandCategory: "info",
   usages: "admin",
@@ -69,19 +69,19 @@ module.exports.run = async function ({ api, event }) {
 
   const time = moment().tz("Asia/Dhaka").format("hh:mm:ss A • DD/MM/YYYY");
 
-  const design = `👑 ${bold("KING_JUWEL")} 👑
+  const design = `👑 ${bold("KING_Samiul")} 👑
 ━━━━━━━━━━━━━━
 👤 ${bold("IDENTITY")}
-🧑 Name ➺ ${bold("JUWEL")}
-🎭 Nick ➺ ${bold("MR JUWEL")}
+🧑 Name ➺ ${bold("Samiul")}
+🎭 Nick ➺ ${bold("Samiul islam")}
 🚹 Gender ➺ ${bold("MALE")}
-🎂 Age ➺ ${bold("22+")}
-🎈 Birthday ➺ ${bold("APRIL 24")}
-🩸 Blood ➺ ${bold("A+")}
+🎂 Age ➺ ${bold("20+")}
+🎈 Birthday ➺ ${bold("APRIL 23")}
+🩸 Blood ➺ ${bold("O+")}
 📏 Height ➺ ${bold('5"6')}
-⚖️ Weight ➺ ${bold("54+")}
+⚖️ Weight ➺ ${bold("53+")}
 🕌 Religion ➺ ${bold("ISLAM")}
-🏡 Address ➺ ${bold("RANGPUR")}
+🏡 Address ➺ ${bold("Rajshahi")}
 ━━━━━━━━━━━━━━
 💫 ${bold("ATTITUDE")}
 😈 Attitude ➺ ${bold("KING")}
@@ -92,14 +92,14 @@ module.exports.run = async function ({ api, event }) {
 ━━━━━━━━━━━━━━
 🌐 ${bold("CONTACT")}
 📘 Messenger ➺ mrjuwel444
-📱 WhatsApp ➺ +8801943488192
+📱 WhatsApp ➺ +8801788306506
 📸 Instagram ➺ mrjuwel_2025
 🎵 TikTok ➺ mrjuwel2025
 ✈️ Telegram ➺ mrjuwel2025
-📧 Email ➺ mrjuwel315@gmail.com
+📧 Email ➺ ******
 ━━━━━━━━━━━━━━
 🕒 ${bold(time)}
-👑 ${bold("POWERED BY JUWEL")} 👑`;
+👑 ${bold("POWERED BY SAMIUL")} 👑`;
 
   return sendAndDelete(api, event, design);
 };
